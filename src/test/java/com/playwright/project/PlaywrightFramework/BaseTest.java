@@ -58,6 +58,10 @@ public class BaseTest {
 		pg = context.newPage();
 		pg.setDefaultTimeout(7000); //default timeout for all actions is 5 seconds. This will set the default timeout to 7 seconds for all actions.
 		url = prop.getProperty(envname+".baseurl");
+		if (url == null || url.isBlank()) {
+			throw new IllegalStateException("Missing URL property for key: " + envname + ".baseurl");
+		}
+		url = url.trim();
 
 		PlaywrightAssertions.setDefaultAssertionTimeout(7000); //default timeout for all assertions is 5 seconds. This will set the default timeout to 7 seconds for all assertions.
 		
