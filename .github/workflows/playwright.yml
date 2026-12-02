@@ -40,5 +40,5 @@ jobs:
       - name: Ensure browsers are installed
         run: mvn exec:java -e -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install --with-deps"
       - name: Run tests
-	    run: echo "Running tests on browser: ${{ inputs.browser }} and environment: ${{ inputs.env }}"
+	    run: echo "Running tests on browser: ${{ github.event.inputs.browser }} and environment: ${{ github.event.inputs.env }}"
         run: mvn test -PSmokeTest -Dbrowser=${{ inputs.browser }} -Denv=${{ inputs.env }}
