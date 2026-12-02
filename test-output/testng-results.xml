@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="5" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-02T17:42:03 IST" name="Playwright Test Suite" finished-at="2026-12-02T17:43:02 IST" duration-ms="59366">
+    <groups>
+      <group name="Smoke">
+        <method signature="FrameworkBuiltDDTest.chrome(java.util.HashMap)[pri:0, instance:com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest@689604d9]" name="chrome" class="com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2026-12-02T17:42:03 IST" name="Playwright Tests" finished-at="2026-12-02T17:43:02 IST" duration-ms="59366">
+      <class name="com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest@689604d9]" started-at="2026-12-02T17:42:03 IST" name="setup" finished-at="2026-12-02T17:42:11 IST" duration-ms="7970" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="chrome(java.util.HashMap)[pri:0, instance:com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest@689604d9]" started-at="2026-12-02T17:42:11 IST" name="chrome" description="This test is to verify the event booking functionality" data-provider="eventbookingdata" finished-at="2026-12-02T17:42:27 IST" duration-ms="15672" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dateTime=2027-06-15T10:00, venue=HICC Convention Center, city=Hyderabad, phone=9876543210, price=1500, description=Annual technology conference for developers, fullName=Rahul Shetty, titlePrefix=Tech Conference, category=Conference, totalSeats=100, email=rahul.student@example.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chrome -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest@689604d9]" started-at="2026-12-02T17:42:27 IST" name="setup" finished-at="2026-12-02T17:42:29 IST" duration-ms="1913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="chrome(java.util.HashMap)[pri:0, instance:com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest@689604d9]" started-at="2026-12-02T17:42:29 IST" name="chrome" description="This test is to verify the event booking functionality" data-provider="eventbookingdata" finished-at="2026-12-02T17:42:44 IST" duration-ms="14770" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dateTime=2027-08-20T18:00, venue=Palace Grounds, city=Bangalore, phone=9123456789, price=2500, description=Live music festival with top artists, fullName=Test Automation User, titlePrefix=Music Festival, category=Festival, totalSeats=200, email=automation.test@example.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chrome -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest@689604d9]" started-at="2026-12-02T17:42:44 IST" name="setup" finished-at="2026-12-02T17:42:47 IST" duration-ms="3129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="chrome(java.util.HashMap)[pri:0, instance:com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest@689604d9]" started-at="2026-12-02T17:42:47 IST" name="chrome" description="This test is to verify the event booking functionality" data-provider="eventbookingdata" finished-at="2026-12-02T17:43:02 IST" duration-ms="15700" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{dateTime=2027-10-12T09:30, venue=Chennai Trade Centre, city=Chennai, phone=9988776655, price=1800, description=Networking and pitch event for early-stage founders, fullName=QA Lead Tester, titlePrefix=Startup Summit, category=Workshop, totalSeats=150, email=qa.lead@example.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chrome -->
+      </class> <!-- com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest -->
+    </test> <!-- Playwright Tests -->
+  </suite> <!-- Playwright Test Suite -->
+</testng-results>

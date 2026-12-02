@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 79.00 s -- in com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest

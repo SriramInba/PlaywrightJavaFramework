@@ -1,0 +1,95 @@
+<html>
+<head>
+<title>TestNG:  Playwright Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Playwright Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>3/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Dec 02 17:42:03 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>59 seconds (59366 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td>Smoke </td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest.chrome()'><b>chrome</b><br>Test class: com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest<br>Test method: This test is to verify the event booking functionality<br>Parameters: {dateTime=2027-06-15T10:00, venue=HICC Convention Center, city=Hyderabad, phone=9876543210, price=1500, description=Annual technology conference for developers, fullName=Rahul Shetty, titlePrefix=Tech Conference, category=Conference, totalSeats=100, email=rahul.student@example.com}</td>
+<td></td>
+<td>15</td>
+<td>com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest@689604d9</td></tr>
+<tr>
+<td title='com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest.chrome()'><b>chrome</b><br>Test class: com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest<br>Test method: This test is to verify the event booking functionality<br>Parameters: {dateTime=2027-10-12T09:30, venue=Chennai Trade Centre, city=Chennai, phone=9988776655, price=1800, description=Networking and pitch event for early-stage founders, fullName=QA Lead Tester, titlePrefix=Startup Summit, category=Workshop, totalSeats=150, email=qa.lead@example.com}</td>
+<td></td>
+<td>15</td>
+<td>com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest@689604d9</td></tr>
+<tr>
+<td title='com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest.chrome()'><b>chrome</b><br>Test class: com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest<br>Test method: This test is to verify the event booking functionality<br>Parameters: {dateTime=2027-08-20T18:00, venue=Palace Grounds, city=Bangalore, phone=9123456789, price=2500, description=Live music festival with top artists, fullName=Test Automation User, titlePrefix=Music Festival, category=Festival, totalSeats=200, email=automation.test@example.com}</td>
+<td></td>
+<td>14</td>
+<td>com.playwright.project.PlaywrightFramework.FrameworkBuiltDDTest@689604d9</td></tr>
+</table><p>
+</body>
+</html>

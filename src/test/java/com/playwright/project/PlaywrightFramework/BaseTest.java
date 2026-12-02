@@ -1,0 +1,69 @@
+package com.playwright.project.PlaywrightFramework;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.nio.file.Paths;
+import java.util.List;
+import java.util.Properties;
+
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeMethod;
+
+import com.microsoft.playwright.Browser;
+import com.microsoft.playwright.BrowserContext;
+import com.microsoft.playwright.BrowserType;
+import com.microsoft.playwright.Page;
+import com.microsoft.playwright.Playwright;
+import com.microsoft.playwright.Tracing;
+import com.microsoft.playwright.assertions.PlaywrightAssertions;
+
+public class BaseTest {
+
+	Playwright pw;
+	Browser browser;
+	Page pg;
+	BrowserContext context;
+	String url;
+	@BeforeMethod(alwaysRun = true)
+	public void setup() throws IOException {
+
+		Properties prop = new Properties();
+		FileInputStream fis = new FileInputStream("src\\test\\java\\resources\\config.properties");
+		prop.load(fis);		
+		String browsername = System.getProperty("browser")!=null ? System.getProperty("browser") : prop.getProperty("browser");
+		String envname = System.getProperty("env")!=null ? System.getProperty("env") : prop.getProperty("qa");
+		//String browsername = prop.getProperty("browser");
+
+		if("firefox".equalsIgnoreCase(browsername)) {
+			pw = Playwright.create();
+			browser = pw.firefox().launch(new BrowserType.LaunchOptions().setHeadless(false));
+		}
+		else if("webkit".equalsIgnoreCase(browsername)) {
+			pw = Playwright.create();
+			browser = pw.webkit().launch(new BrowserType.LaunchOptions().setHeadless(false));
+		}
+		else {
+			pw = Playwright.create();
+			browser = pw.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false).setArgs(List.of("--start-maximized")));
+		}
+
+		//pw = Playwright.create();
+		//browser = pw.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false)); //Default is headless mode
+		//Browser browser = pw.chromium().launch(new BrowserType.LaunchOptions().setChannel("chrome").setHeadless(false)); //Channel is used to launch the browser installed in the system. Default is headless mode
+		//Browser browser = pw.chromium().launch();
+		context = browser.newContext(new Browser.NewContextOptions().setViewportSize(null)); //BrowserContext is used to create a new browser context. It is used to create a new incognito window
+		pg = context.newPage();
+		pg.setDefaultTimeout(7000); //default timeout for all actions is 5 seconds. This will set the default timeout to 7 seconds for all actions.
+		url = prop.getProperty(envname+".baseurl");
+
+		PlaywrightAssertions.setDefaultAssertionTimeout(7000); //default timeout for all assertions is 5 seconds. This will set the default timeout to 7 seconds for all assertions.
+		
+		
+	}
+	
+	@AfterMethod
+	public void teardown() {
+			pw.close();
+		
+	}
+}

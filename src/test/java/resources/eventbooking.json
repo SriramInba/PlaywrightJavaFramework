@@ -1,0 +1,41 @@
+[
+    {
+        "titlePrefix": "Tech Conference",
+        "description": "Annual technology conference for developers",
+        "category": "Conference",
+        "city": "Hyderabad",
+        "venue": "HICC Convention Center",
+        "dateTime": "2027-06-15T10:00",
+        "price": "1500",
+        "totalSeats": "100",
+        "fullName": "Rahul Shetty",
+        "email": "rahul.student@example.com",
+        "phone": "9876543210"
+    },
+    {
+        "titlePrefix": "Music Festival",
+        "description": "Live music festival with top artists",
+        "category": "Festival",
+        "city": "Bangalore",
+        "venue": "Palace Grounds",
+        "dateTime": "2027-08-20T18:00",
+        "price": "2500",
+        "totalSeats": "200",
+        "fullName": "Test Automation User",
+        "email": "automation.test@example.com",
+        "phone": "9123456789"
+    },
+    {
+        "titlePrefix": "Startup Summit",
+        "description": "Networking and pitch event for early-stage founders",
+        "category": "Workshop",
+        "city": "Chennai",
+        "venue": "Chennai Trade Centre",
+        "dateTime": "2027-10-12T09:30",
+        "price": "1800",
+        "totalSeats": "150",
+        "fullName": "QA Lead Tester",
+        "email": "qa.lead@example.com",
+        "phone": "9988776655"
+    }
+]
