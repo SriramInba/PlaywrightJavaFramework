@@ -28,7 +28,7 @@ public class BaseTest {
 	public void setup() throws IOException {
 
 		Properties prop = new Properties();
-		FileInputStream fis = new FileInputStream("src\\test\\java\\resources\\config.properties");
+		FileInputStream fis = new FileInputStream("/src/test/java/resources/config.properties");
 		prop.load(fis);		
 		String browsername = System.getProperty("browser")!=null ? System.getProperty("browser") : prop.getProperty("browser");
 		String envname = System.getProperty("env")!=null ? System.getProperty("env") : prop.getProperty("qa");
