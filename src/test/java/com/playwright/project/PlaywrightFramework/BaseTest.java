@@ -36,15 +36,17 @@ public class BaseTest {
 
 		if("firefox".equalsIgnoreCase(browsername)) {
 			pw = Playwright.create();
-			browser = pw.firefox().launch(new BrowserType.LaunchOptions().setHeadless(false));
+			browser = pw.firefox().launch(new BrowserType.LaunchOptions());
 		}
 		else if("webkit".equalsIgnoreCase(browsername)) {
 			pw = Playwright.create();
-			browser = pw.webkit().launch(new BrowserType.LaunchOptions().setHeadless(false));
+			browser = pw.webkit().launch(new BrowserType.LaunchOptions());
 		}
 		else {
 			pw = Playwright.create();
-			browser = pw.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false).setArgs(List.of("--start-maximized")));
+			//browser = pw.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false).setArgs(List.of("--start-maximized")));
+			browser = pw.chromium().launch(new BrowserType.LaunchOptions());
+
 		}
 
 		//pw = Playwright.create();
