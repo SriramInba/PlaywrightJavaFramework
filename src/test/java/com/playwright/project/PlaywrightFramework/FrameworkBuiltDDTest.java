@@ -28,7 +28,7 @@ public class FrameworkBuiltDDTest extends BaseTest {
 	@DataProvider(name = "eventbookingdata")
 	public Object[][] eventbookingdata() throws IOException {
 		//return Jsonutil.jsondata("\\src\\test\\java\\resources\\eventbooking.json");
-		return Jsonutil.jsondata("src/test/java/resources/eventbooking.json");
+		return Jsonutil.jsondata("/src/test/java/resources/eventbooking.json");
 	}
 	
 	@Test(dataProvider = "eventbookingdata",description = "This test is to verify the event booking functionality",groups = {"Smoke"})
