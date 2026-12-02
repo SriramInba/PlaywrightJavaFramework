@@ -31,8 +31,8 @@ public class BaseTest {
 		//FileInputStream fis = new FileInputStream("/src/test/java/resources/config.properties");
 		FileInputStream fis1 = new FileInputStream(System.getProperty("user.dir") + "/src/test/java/resources/config.properties");
 		prop.load(fis1);		
-		String browsername = System.getProperty("browser")!=null ? System.getProperty("browser") : prop.getProperty("browser");
-		String envname = System.getProperty("env")!=null ? System.getProperty("env") : prop.getProperty("qa");
+		String browsername = (System.getProperty("browser")!=null && !System.getProperty("browser").isBlank()) ? System.getProperty("browser").trim() : prop.getProperty("browser");
+		String envname = (System.getProperty("env")!=null && !System.getProperty("env").isBlank()) ? System.getProperty("env").trim() : prop.getProperty("qa");
 		//String browsername = prop.getProperty("browser");
 
 		if("firefox".equalsIgnoreCase(browsername)) {
