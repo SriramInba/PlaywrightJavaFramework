@@ -35,7 +35,7 @@ public class FrameworkBuiltTest extends BaseTest {
 		Locator targetcard = ep.findevent(eventtitle);
 		int seatbefore = ep.getseats(targetcard);	
 		Bookingpage bp = ep.gotobooking(targetcard);
-		bp.viewbooking();
+		bp.viewbooking("SriramDeepak","sriraminba03@gmail.com","8792583669");
 		ep.goToEventPage();
 		Locator targetcard1 = ep.findevent(eventtitle);
 		int seatafter = ep.getseats(targetcard1);
